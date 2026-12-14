@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Profile</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    color: #333;
+}
+
+.profile {
+    max-width: 650px;
+    margin: 60px auto;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px #00000015;
+}
+
+.header {
+    background: #142b49;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background: #dce8f5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    font-size: 45px;
+}
+
+.header h1 {
+    margin-bottom: 8px;
+}
+
+.content {
+    padding: 30px;
+}
+
+.content h2 {
+    color: #142b49;
+}
+
+.skills span {
+    display: inline-block;
+    background: #e5efff;
+    color: #2456a6;
+    padding: 9px 15px;
+    border-radius: 20px;
+    margin: 5px;
+}
+
+.contact {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 7px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #777;
+    background: #f7f9fc;
+}
+
+@media(max-width: 600px) {
+    .profile {
+        margin: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="profile">
+
+    <div class="header">
+        <div class="avatar">👤</div>
+
+        <h1>Dr siav Dihs</h1>
+        <p>Web Developer | Professional</p>
+    </div>
+
+    <div class="content">
+
+        <h2>About Me</h2>
+        <p>
+            Hello! I am a passionate professional
+            interested in technology, innovation
+            and building useful solutions.
+        </p>
+
+        <h2>My Skills</h2>
+
+        <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Web Design</span>
+        </div>
+
+        <h2>Contact Information</h2>
+
+        <p>Email: yourname@example.com</p>
+        <p>Location: India</p>
+
+        <a class="contact"
+           href="mailto:yourname@example.com">
+           Contact Me
+        </a>
+
+    </div>
+
+    <footer>
+        © 2026 Your Name | All Rights Reserved
+    </footer>
+
+</div>
+
+</body>
+</html>
